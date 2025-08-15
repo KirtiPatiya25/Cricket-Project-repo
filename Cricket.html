@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1> Bat Ball Game </h1>
+    <button onclick="
+    let randomNumber = Math.random() * 3;
+    let computerChoice;
+    if(randomNumber > 0 && randomNumber < 1){
+        computerChoice = 'Bat';
+        // console.log('computer choice is Bat');
+    }else if(randomNumber > 1 && randomNumber <=2){
+        computerChoice = 'Ball';
+        // console.log('computer choice is Ball');
+    }else{
+        computerChoice = 'stump';
+        // console.log('computer choice is stump');
+    }
+    const computerChoiceMsg = `computer choice is ${computerChoice}`;
+
+
+    let resultMsg;
+    if(computerChoice ==  'Ball'){
+        resultMsg = 'User Won';
+    }else if(computerChoice == 'Bat'){
+        resultMsg = 'Its a Tie';
+    }else{
+        resultMsg = 'computer Won';
+    }
+
+    alert(`You have choosen Bat. computer choice is ${computerChoice} and ${resultMsg}`);
+
+    ">Bat</button>
+
+    <button onclick="
+    randomNumber = Math.random() * 3;
+    if(randomNumber > 0 && randomNumber <=1){
+        computerChoice = 'Bat';
+    }
+    else if(randomNumber > 1 && randomNumber <=2){
+        computerChoice = 'Ball';
+    }
+    else{
+        computerChoice = 'stump';
+    }
+
+    
+    if(computerChoice == 'Bat'){
+        resultMsg = 'computer Won ';
+    }
+    else if(computerChoice == 'Ball'){
+        resultMsg = 'Its a tie';
+    }
+    else{
+        resultMsg = ' User Won';
+    }
+
+    alert(`You have choosen Ball. computer choice is ${computerChoice} and ${resultMsg}`);
+
+    ">Ball</button>
+
+    <button onclick="
+    randomNumber = Math.random() * 3;
+    if(randomNumber > 0 && randomNumber <= 1){
+        computerChoice = 'Bat';
+        // console.log('computer choice is Bat');
+    }else if(randomNumber > 1 && randomNumber <=2){
+        computerChoice = 'Ball';
+        // console.log('computer choice is Ball');
+    }else{
+        computerChoice = 'stump';
+        // console.log('computer choice is stump');
+    }
+
+
+    if(computerChoice ==  'Ball'){
+        resultMsg = 'computer has Won ';
+    }else if(computerChoice == 'Bat'){
+        resultMsg = 'user Won';
+    }else{
+        resultMsg = 'Its a Tie';
+    }
+
+    alert(`You have choosen Stump. computer choice is ${computerChoice} and ${resultMsg}`);
+
+    ">Stump</button>
+</body>
+</html>
